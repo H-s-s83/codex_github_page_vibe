@@ -38,15 +38,18 @@ PowerShell 실행 정책으로 `npm`이 차단되면 `npm.cmd run dev` 또는 `n
 
 ## GitHub Pages 배포
 
-1. GitHub 저장소를 만들고 이 폴더의 파일을 `main` 브랜치에 업로드합니다. `index.html`이 저장소 최상위에 있어야 합니다.
-2. 저장소의 **Settings → Pages**로 이동합니다.
-3. **Build and deployment → Source**에서 **Deploy from a branch**를 선택합니다.
-4. 브랜치는 **main**, 폴더는 **/(root)**로 선택하고 **Save**를 누릅니다.
-5. 배포가 끝나면 Pages 화면의 사이트 주소로 접속합니다.
+사이트: [DEVFOLIO 포트폴리오](https://h-s-s83.github.io/codex_github_page_vibe/)
+
+1. 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 설정합니다. 현재 저장소에는 이 설정이 적용되어 있습니다.
+2. 파일을 수정하고 `main` 브랜치에 push하면 `.github/workflows/pages.yml`이 정적 파일을 자동으로 배포합니다. 패키지 설치나 빌드는 필요하지 않습니다.
+3. **Actions → Deploy portfolio to GitHub Pages**에서 실행 결과와 사이트 주소를 확인합니다.
+4. 변경 없이 다시 배포하려면 같은 워크플로의 **Run workflow**를 실행합니다.
+
+HTML, CSS, JavaScript, 아이콘과 `assets/` 폴더만 게시합니다. 이력서 PDF나 프로젝트 이미지는 `assets/`에 넣으세요.
 
 프로젝트 저장소의 일반적인 주소는 `https://사용자명.github.io/저장소명/`입니다. `사용자명.github.io`라는 저장소를 사용하면 `https://사용자명.github.io/`에서 열립니다. 모든 사이트 리소스는 상대 경로로 연결되어 두 방식 모두 사용할 수 있습니다. `.nojekyll` 파일도 포함되어 있습니다.
 
-설정 근거: [GitHub 공식 Pages 게시 소스 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+설정 근거: [GitHub 공식 Pages 워크플로 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 ## 구성
 
@@ -58,6 +61,7 @@ script.js           프로젝트 필터, 상세 모달, 메뉴, 연락처
 favicon.svg         사이트 아이콘
 .nojekyll           GitHub Pages 정적 파일 설정
 scripts/serve.mjs   설치 없이 쓰는 로컬 미리보기 서버
+.github/workflows/pages.yml  push 및 수동 재배포 워크플로
 ```
 
 키보드 포커스, 본문 바로가기, 기본 dialog의 포커스 관리와 Escape 닫기, 모션 감소 설정을 반영했습니다. Google Fonts 연결이 없어도 시스템 글꼴로 표시됩니다. 서버, 데이터베이스, 비밀키는 필요하지 않습니다.
