@@ -1,0 +1,12 @@
+{
+  "name": "devfolio-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Pages를 위한 개발자 채용 포트폴리오",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

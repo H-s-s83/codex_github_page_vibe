@@ -1,0 +1,75 @@
+// 이 파일에서 개인 정보, 프로젝트, 기술 스택을 수정하세요.
+// 등록하지 않은 외부 링크는 화면에 표시하지 않습니다.
+window.PORTFOLIO = {
+  profile: {
+    name: "Your Name",
+    role: "FRONTEND DEVELOPER",
+    description: "작은 인터랙션부터 견고한 구조까지.\n사용하기 좋은 경험을 만드는 프론트엔드 개발자입니다.",
+    about: "동작하는 화면을 넘어, 누구나 편하게 사용할 수 있는 제품을 지향합니다. 문제를 작게 나누고, 선택의 이유를 설명하며, 함께 더 나은 답을 찾아갑니다.",
+    email: "", // 예: hello@example.com
+    github: "", // 예: https://github.com/사용자명
+    blog: "", // https:// 로 시작하는 블로그 주소
+    resume: "", // 예: ./assets/resume.pdf
+  },
+  projects: [
+    {
+      id: "flowboard",
+      number: "01",
+      name: "Flowboard",
+      subtitle: "흩어진 할 일을, 하나의 흐름으로",
+      description: "할 일과 진행 상태를 한눈에 파악하는 칸반 기반 작업 관리 서비스.",
+      category: "web",
+      type: "WEB APPLICATION",
+      visual: "board",
+      tags: ["React", "TypeScript", "Zustand"],
+      isSample: true,
+      role: "샘플 · 프론트엔드 설계 및 UI 개발",
+      problem: "여러 곳에 흩어진 작업의 우선순위와 진행 상태를 파악하기 어렵다는 문제에서 출발한 예시입니다.",
+      solution: "칸반 보드로 작업 흐름을 시각화하고, 검색과 필터로 필요한 작업에 빠르게 접근하도록 구성합니다. 키보드로도 작업 상태를 변경할 수 있도록 설계합니다.",
+      learning: "실제 프로젝트로 교체할 때 상태 관리 방식을 선택한 이유, 접근성을 고려한 구현, 검증한 결과를 구체적으로 적어주세요.",
+      github: "",
+      live: "",
+    },
+    {
+      id: "sunday",
+      number: "02",
+      name: "Sunday Market",
+      subtitle: "취향을 발견하는 작은 즐거움",
+      description: "탐색부터 장바구니까지, 일관된 구매 경험을 고민한 라이프스타일 스토어.",
+      category: "web",
+      type: "COMMERCE EXPERIENCE",
+      visual: "shop",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+      isSample: true,
+      role: "샘플 · 상품 탐색 및 장바구니 UI 개발",
+      problem: "상품 정보가 복잡하고 탐색 경로가 길어 원하는 상품을 찾기 어려운 상황을 가정한 예시입니다.",
+      solution: "상품 카드의 정보 위계를 정리하고, 카테고리 필터와 장바구니 피드백을 일관되게 구성합니다. 모바일 환경의 탐색 흐름도 함께 고려합니다.",
+      learning: "실제 프로젝트로 교체할 때 렌더링 전략, 이미지 최적화, 로딩과 오류 처리 경험을 근거와 함께 적어주세요.",
+      github: "",
+      live: "",
+    },
+    {
+      id: "devkit",
+      number: "03",
+      name: "Devkit UI",
+      subtitle: "반복은 줄이고, 일관성은 높이고",
+      description: "작은 규칙으로 더 빠르고 일관된 인터페이스를 만드는 컴포넌트 라이브러리.",
+      category: "tool",
+      type: "DESIGN SYSTEM",
+      visual: "system",
+      tags: ["React", "Storybook", "CSS"],
+      isSample: true,
+      role: "샘플 · 디자인 토큰 및 공통 컴포넌트 설계",
+      problem: "화면마다 버튼과 입력 필드의 형태 및 동작이 달라지는 상황에서 출발한 예시입니다.",
+      solution: "색상, 간격, 타이포그래피를 토큰으로 정리하고 컴포넌트의 상태와 키보드 동작을 정의합니다. 사용 예제를 문서화해 팀에서 같은 규칙을 공유합니다.",
+      learning: "실제 프로젝트로 교체할 때 컴포넌트 API 설계의 근거, 사용 피드백, 유지보수 과정에서 배운 점을 적어주세요.",
+      github: "",
+      live: "",
+    },
+  ],
+  skills: [
+    { icon: "</>", title: "Frontend", caption: "사용자와 만나는 화면", items: ["JavaScript", "TypeScript", "React", "Next.js", "HTML / CSS"] },
+    { icon: "◇", title: "UI & Experience", caption: "디테일로 완성하는 경험", items: ["Responsive Web", "Accessibility", "Tailwind CSS", "Figma"] },
+    { icon: "⑂", title: "Tools & Collaboration", caption: "함께 더 잘 만들기 위한 도구", items: ["Git / GitHub", "Vite", "Storybook", "Notion"] },
+  ],
+};
